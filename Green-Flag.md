@@ -2,7 +2,8 @@
 
 The Green Flag is the start point of every level.
 
-> **Green Flag**
+
+***
 
 Origin: [Scratch Library](https://en.scratch-wiki.info/wiki/Library) (around 2013)
 
