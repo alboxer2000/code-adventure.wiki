@@ -1,5 +1,3 @@
-### _**This page is getting feedback from players if it should exist.**_
-
 The Green Flag is the start point of every level.
 
 
